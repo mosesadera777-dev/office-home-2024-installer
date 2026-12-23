@@ -1,0 +1,3 @@
+# Windows needs these files exactly as they are (CRLF line ends), however they are downloaded.
+*.ps1 -text
+*.cmd -text
